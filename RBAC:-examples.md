@@ -82,3 +82,6 @@ var id = 'App.um.controller.Chat'
         }
     }
 ```
+![image](https://cloud.githubusercontent.com/assets/243627/4465451/b7d16fa2-48db-11e4-9e49-54163dd0c822.png)
+
+![image](https://cloud.githubusercontent.com/assets/243627/4465474/ee4fbd2c-48db-11e4-8aca-139319592b15.png)
