@@ -21,6 +21,15 @@ if(window.Ext){
     Ext.ns("App.um.wes")
     App.um.wes = Ext.Component
 }
+
+// instead of:
+App.um.wes = (
+function create_backend_wait_events(conn){
+var defaults
+    /* channel#2: receive events from backend, send user status */
+        return 'something'
+    }
+})(Ext.create(App.backend.Connection))
 ```
 
 Mutual check of `'App.view.Window->tools.refresh'` on both sides:
