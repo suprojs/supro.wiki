@@ -1,10 +1,14 @@
+RBAC: permissions, roles, users
+
 ####  app module: userman
 
 Permissions are called `can`s. [wiki page with examples](https://github.com/olecom/supro/wiki/RBAC:-examples)
 
 Goal is to get all `can`s for a user authenticating by one of the roles.
 
-Demo (users are below, `pass` is self): http://supro.dela.by:3007/
+Live Demo: http://supro.dela.by:3007/
+
+(users as in text below: `dev, admin, test, utest`, `pass` is self)
 
 ####  Types of `can`s:
 1) `'App.um.wes'`: Access class name as file name  ==>> `'userman/wes.js'` to load into UI
