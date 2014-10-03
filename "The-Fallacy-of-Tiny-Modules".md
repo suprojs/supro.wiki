@@ -4,4 +4,4 @@ Because "someone has to put it all together and then, all the complexity is goin
 
 http://hueniverse.com/2014/05/30/the-fallacy-of-tiny-modules/
 
-Thanks right, i do't want to stand by the fan.
+That is right! I do't want to stand by the fan.
