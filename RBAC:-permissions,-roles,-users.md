@@ -19,7 +19,7 @@ Live Demo: http://supro.dela.by:3007/
 
 4) `'module.pingback'` || `'modules.*'`: allowed app modules
 
-Any **can** that allow something and is specified in a role definition must have symmetrical deny effect by default (done by `initAuth() && mwBasicAuthorization() @ app_back_userman`).
+Any **can** that allows something and is specified in a role definition must have symmetrical deny effect by default (done by `initAuth() && mwBasicAuthorization() @ app_back_userman`).
 
 Apply deny logic:
 
