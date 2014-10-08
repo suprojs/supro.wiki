@@ -40,7 +40,7 @@ Apply deny logic:
 * Defined `can`s cannot be redefined latter in next modules.
 * Secured and fused `Can`s cannot appear in any form (as can or in role) in next modules.
 
-on run
+on run (definition with respect to `req.session.can`)
 
 * any undefined API all (e.g. `/um/lib/chat`) is **denied** by default, i.e. if must be explicit permission to allow it
 * any undefined static file permission **allows** file to be access by default
