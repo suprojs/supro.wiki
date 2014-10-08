@@ -40,6 +40,11 @@ Apply deny logic:
 * Defined `can`s cannot be redefined latter in next modules.
 * Secured and fused `Can`s cannot appear in any form (as can or in role) in next modules.
 
+on run
+
+* any undefined API all (e.g. `/um/lib/chat`) is **denied** by default, i.e. if must be explicit permission to allow it
+* any undefined static file permission **allows** file to be access by default
+
 ####  Compiled `rbac`:
 List of `can`s may have arrays-unions for ease of assigning them in roles (`userman/lib/rbac.js`).
 [wiki page with examples](https://github.com/olecom/supro/wiki/RBAC:-examples)
