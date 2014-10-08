@@ -82,7 +82,11 @@ var id = 'App.um.controller.Chat'
         }
     }
 ```
-After https://github.com/olecom/enjsms/commit/2f2057a6b841c15470448733ea98a29d06f1e0b9 that information can be seen in UI:
+After https://github.com/olecom/enjsms/commit/2f2057a6b841c15470448733ea98a29d06f1e0b9 RBAC information can be seen in UI:
 ![image](https://cloud.githubusercontent.com/assets/243627/4465451/b7d16fa2-48db-11e4-9e49-54163dd0c822.png)
 
 ![image](https://cloud.githubusercontent.com/assets/243627/4465474/ee4fbd2c-48db-11e4-8aca-139319592b15.png)
+
+Example of an authenticated user with compiled authorization info:
+
+![image](https://cloud.githubusercontent.com/assets/243627/4552333/d7261ba4-4e81-11e4-9eaa-f37062e4bf31.png)
