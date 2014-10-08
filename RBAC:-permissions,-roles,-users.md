@@ -33,6 +33,13 @@ Apply deny logic:
 
 3) `fuses_can`: special private hash of permissions that can not appear in any further app module as allowing something
 
+####  Logic checklist:
+
+* All `can`s must be defined and assigned true in main `Can` hash before authentication process which constructs `req.session.can`.
+* `Can`s that are listed in a role are defined in `Can` by `rbac.init_auth()`. Exception are Secured `can`s. They must be defined in Can explicitly before listed in role.
+* Defined `can`s cannot be redefined latter in next modules.
+* Secured and fused `Can`s cannot appear in any form (as can or in role) in next modules.
+
 ####  Compiled `rbac`:
 List of `can`s may have arrays-unions for ease of assigning them in roles (`userman/lib/rbac.js`).
 [wiki page with examples](https://github.com/olecom/supro/wiki/RBAC:-examples)
