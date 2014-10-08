@@ -130,7 +130,6 @@ List of `can`s may have arrays-unions for ease of assigning them in roles (`user
      'user.test':
       [ 'module.enjsms',
         'App.um.wes',
-        ,
         'App.um.controller.Chat',
         'App.um.view.Chat',
         '/um/lib/wes',
