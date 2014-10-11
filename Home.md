@@ -5,3 +5,6 @@
 [Node.JS Mailing List / Google Group](https://groups.google.com/forum/#!topic/nodejs/Rp3kfJoYiHY): Simple node.js support for rich apps on ExtJS
 
 [node-webkit Mailing List / Google Group](https://groups.google.com/forum/#!topic/node-webkit/N0jkYc6u9Vw): ExtJS-based platform for rapid development of office applications (like Excel/VBA, Delphi)
+
+----
+["Yellow dollar sign" from Feifei](http://www.favicon.cc/?action=icon&file_id=586714)
