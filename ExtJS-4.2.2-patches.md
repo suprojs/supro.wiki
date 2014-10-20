@@ -1,7 +1,6 @@
-There is some licensing crap is flowing inside Sencha.
+[There is some licensing crap is flowing inside Sencha.](http://www.sencha.com/forum/showthread.php?200033-Public-ExtJS-github-repository!/page5).
 
-I was asked to remove fork of the repo with defacto GPLed ExtJS 4.2.2. 
-http://www.sencha.com/forum/showthread.php?200033-Public-ExtJS-github-repository!/page5
+I was asked to remove fork of the repo with [defacto GPLed ExtJS 4.2.2](http://web.archive.org/web/20131001121723/http://www.sencha.com/products/extjs/download/)
 
 So for now i just share screenshot of my patches: 
 
