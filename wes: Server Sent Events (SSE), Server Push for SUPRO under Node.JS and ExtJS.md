@@ -5,7 +5,6 @@ UI: [App.um.wes()](https://github.com/suprojs/supro/blob/master/app_modules/user
 Backend: [/um/lib/wes](https://github.com/suprojs/supro/blob/master/app_modules/userman/lib/wes.js)
 
 Examples of usage in backend from chat in userman app_module:
-https://github.com/suprojs/supro/blob/master/app_modules/userman/lib/chat_user.js
 
 List user sessions:
 ```js
@@ -17,6 +16,8 @@ function api_user(ret, api, l____, req, r__, n___){
     ret.success = true
 }
 ```
+https://github.com/suprojs/supro/blob/master/app_modules/userman/lib/chat_user.js
+
 
 Send(broadcast) chat text:
 ```js
@@ -29,3 +30,4 @@ var msg = JSON.stringify(req.json) + '\n'
     res.json(ret)
 }
 ```
+https://github.com/suprojs/supro/blob/master/app_modules/userman/lib/chat_text.js
