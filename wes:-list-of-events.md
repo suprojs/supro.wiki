@@ -5,7 +5,7 @@ Ext.globalEvents.fireEvent('createViewport')
 Ext.globalEvents.fireEventArgs('usts@UI',...)
 Ext.globalEvents.fireEventArgs('logout',...)
 Ext.globalEvents.fireEventArgs('initwes@UI',...)
-Ext.globalEvents.fireEventArgs('wes4UI',...)
+Ext.globalEvents.fireEventArgs('wes4UI',...)// multiplex backend event into UI
 ```
 ## backend userman auth:
 ```js
@@ -22,6 +22,6 @@ wes.broadcast('out@um',...)
 ```js
 'initwes@UI': handleInitBackendWaitEvents,
 'usts@UI': changeUserStatus,
-'wes4UI': backendEventsCtlLogin,
+'wes4UI': backendEventsCtlLogin,// backend to UI event multiplexor
 logout: logout
 ```
