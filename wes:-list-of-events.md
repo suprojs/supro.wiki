@@ -17,3 +17,11 @@ wes.broadcast('out@um',...)
 ```js
 'errdev@um', 'initwes@um', 'Usts@um', 'usts@um', 'uncaught@global'
 ```
+
+## UI Listeners:
+```js
+'initwes@UI': handleInitBackendWaitEvents,
+'usts@UI': changeUserStatus,
+'wes4UI': backendEventsCtlLogin,
+logout: logout
+```
