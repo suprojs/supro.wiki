@@ -31,3 +31,20 @@ var msg = JSON.stringify(req.json) + '\n'
 }
 ```
 https://github.com/suprojs/supro/blob/master/app_modules/userman/lib/chat_text.js
+
+#### wes4store: server push / server side events for `Ext.data.store`
+UI usage:
+```js
+    store = Ext.create(Ext.data.ArrayStore,{
+        storeId: 'lftpd',
+        listeners:{
+            wes4store: function (json){  }
+        }
+    })
+```
+backend:
+```js
+    api.wes.broadcast('wes4store',{ store:'lftpd', data:[1,2,3]})
+```
+https://github.com/suprojs/supro/commit/865307f316fdb795055da79b81ab34e062f174f0
+
