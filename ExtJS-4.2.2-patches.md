@@ -1,4 +1,4 @@
-[There is some licensing crap is flowing inside Sencha.](http://www.sencha.com/forum/showthread.php?200033-Public-ExtJS-github-repository!/page5).
+[There is some licensing crap flowing inside Sencha.](http://www.sencha.com/forum/showthread.php?200033-Public-ExtJS-github-repository!/page5).
 
 I was asked to remove fork of the repo with [defacto GPLed ExtJS 4.2.2](http://web.archive.org/web/20131001121723/http://www.sencha.com/products/extjs/download/):
 ***
@@ -13,3 +13,16 @@ project meets our requirements. Download the GPL version:
 So for now i just share screenshot of my patches against `ext-all-debug.js` which i strip and use: 
 
 ![image](https://cloud.githubusercontent.com/assets/243627/4695921/0b8b48e4-581c-11e4-8969-02e367bdad36.png)
+
+As patches is not framework itself, i want to share some optimizations here (in reverse order):
+
+[[OLE] Ext.store.loadRecords: optimize](https://gist.github.com/olecom/8167d3969d167c7aa40f)
+
+[[FEAT] Ext.data.Store: optimize `totalCount`](https://gist.github.com/olecom/ec6578d0dd27a70d67a0)
+
+[[FEAT] Ext.data.Store.clearFilter: optimize](https://gist.github.com/olecom/ff94db1a73b65febb905)
+
+[[OLE] Ext.define: optimize for the most likely code path](https://gist.github.com/olecom/4ab4cdf8c7e437eb632e)
+
+[[OLE] Ext.define: V8 optimize e.g. don't use `apply` && `arguments`](https://gist.github.com/olecom/a1ef3cfb72e227cc7c4b)
+
