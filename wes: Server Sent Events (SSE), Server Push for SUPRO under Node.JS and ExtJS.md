@@ -35,7 +35,7 @@ https://github.com/suprojs/supro/blob/master/app_modules/userman/lib/chat_text.j
 #### wes4store: server push / server side events for `Ext.data.store`
 UI usage:
 ```js
-    store = Ext.create(Ext.data.ArrayStore,{
+    store = Ext.create(App.store.WES,{
         storeId: 'lftpd',
         listeners:{
             wes4store: function (json){  }
@@ -44,7 +44,14 @@ UI usage:
 ```
 backend:
 ```js
-    api.wes.broadcast('wes4store',{ store:'lftpd', data:[1,2,3]})
+    api.wes.broadcast('wes4store',{
+        store: 'lftpd',
+        data:[
+            { id: 'DUMMY', sts: 'runs', txt: 'runs'},
+            { id: 'NULL'}
+        ]
+    })
 ```
-https://github.com/suprojs/supro/commit/865307f316fdb795055da79b81ab34e062f174f0
+https://github.com/suprojs/supro/commit/ff929d4168f94c116ba55aac2e664a13d35dd995
 
+ui example: https://github.com/suprojs/suprolftpd/commit/a0a002d1e41c77ae92290d51ad52b7d0a7bf06e7
