@@ -20,3 +20,7 @@ App.backend.JS("next(new Error('= oops')) ; ret.async = true; return res.json('=
 ![image](https://cloud.githubusercontent.com/assets/243627/4781891/0e97bc74-5cc8-11e4-9863-976a057b74aa.png)
 
 ![image](https://cloud.githubusercontent.com/assets/243627/4781892/150c5e8e-5cc8-11e4-8ad7-ea85ab248448.png)
+
+
+Example addition of a `can` in RBAC for event:
+https://github.com/suprojs/supro/commit/401256f9677a0a0d9938e9a9be14b368456f6764
