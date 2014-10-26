@@ -14,7 +14,7 @@ So for now i just share screenshot of my patches against `ext-all-debug.js` whic
 
 ![image](https://cloud.githubusercontent.com/assets/243627/4695921/0b8b48e4-581c-11e4-8969-02e367bdad36.png)
 
-As patches is not framework itself, i want to share some optimizations here (in reverse order):
+As patches are not framework itself, i want to share some optimizations here (in reverse order):
 
 [[OLE] Ext.store.loadRecords: optimize](https://gist.github.com/olecom/8167d3969d167c7aa40f)
 
