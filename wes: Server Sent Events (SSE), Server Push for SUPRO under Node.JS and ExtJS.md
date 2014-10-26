@@ -52,6 +52,10 @@ backend:
         ]
     })
 ```
+Development with `module.pingback`: run backend code from UI/console:
+
+![image](https://cloud.githubusercontent.com/assets/243627/4781548/9d1008fa-5ca8-11e4-80ca-6314481f9da1.png)
+
 https://github.com/suprojs/supro/commit/ff929d4168f94c116ba55aac2e664a13d35dd995
 
 ui example: https://github.com/suprojs/suprolftpd/commit/a0a002d1e41c77ae92290d51ad52b7d0a7bf06e7
