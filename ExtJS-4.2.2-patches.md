@@ -26,3 +26,4 @@ As patches is not framework itself, i want to share some optimizations here (in 
 
 [[OLE] Ext.define: V8 optimize e.g. don't use `apply` && `arguments`](https://gist.github.com/olecom/a1ef3cfb72e227cc7c4b)
 
+[[OLE] enable/disable: check `me.disabled` before run; don't use `delete`](https://gist.github.com/olecom/9863b45e81638b077104)
