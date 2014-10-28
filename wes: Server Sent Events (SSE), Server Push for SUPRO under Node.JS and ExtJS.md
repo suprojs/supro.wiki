@@ -59,3 +59,30 @@ Development with `module.pingback`: run backend code from UI/console:
 https://github.com/suprojs/supro/commit/ff929d4168f94c116ba55aac2e664a13d35dd995
 
 ui example: https://github.com/suprojs/suprolftpd/commit/a0a002d1e41c77ae92290d51ad52b7d0a7bf06e7
+
+#### wes4store: events for `model.on('datachanged')`
+
+implementation:
+```diff
+         wes4store: function(json){//{ store: 'storeId', data:[{model}, {model}]}
+-        var view, data, model, j
++        var view, data, model, updated, j
+ 
+             if(this.view){
+                 if(!(view = this.view.view)){// is not grid with view
+ @@ -186,9 +186,9 @@ Ext.define('App.store.WES',{
+             if(Array.isArray(data = json.data)){
+                 for(j = 0; j < data.length; ++j){
+                     if((model = this.getById(data[j].id))){
+-                        if(model.set(data[j])){
++                        if((updated = model.set(data[j]))){
+                             // inform interested parties
+-                            /*model.fireEventArgs('datachanged',[ model ])*/
++                            model.fireEventArgs('datachanged',[ model, updated ])
+                             // if grid view available, highlight row
+```
+https://github.com/suprojs/supro/commit/20b60ebad63664285ec62e154dba9f7259ad51b4
+
+Example of use. Append messages to logs if `model.on('datachanged')`:
+
+https://github.com/suprojs/suprolftpd/commit/771694b315a7d3b7e9b4590ae54580c2c47af43f
