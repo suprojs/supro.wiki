@@ -1,5 +1,7 @@
 #### Wait events from backend: wes
 
+Simple XHR-based long pulling (no socket.io or similar).
+
 UI: [App.um.wes()](https://github.com/suprojs/supro/blob/master/app_modules/userman/wes.js)
 
 Backend: [/um/lib/wes](https://github.com/suprojs/supro/blob/master/app_modules/userman/lib/wes.js)
@@ -86,3 +88,6 @@ https://github.com/suprojs/supro/commit/20b60ebad63664285ec62e154dba9f7259ad51b4
 Example of use. Append messages to logs if `model.on('datachanged')`:
 
 https://github.com/suprojs/suprolftpd/commit/771694b315a7d3b7e9b4590ae54580c2c47af43f
+
+#### REFERENCES
+http://bannockburn.io/2013/06/realtime-grid-updates-with-extjs-nodejs-and-socket-io/
