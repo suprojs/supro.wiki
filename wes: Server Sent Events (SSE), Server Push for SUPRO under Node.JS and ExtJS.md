@@ -89,5 +89,12 @@ Example of use. Append messages to logs if `model.on('datachanged')`:
 
 https://github.com/suprojs/suprolftpd/commit/771694b315a7d3b7e9b4590ae54580c2c47af43f
 
+Also such subevents (i.e. single data updates) can be queued by event multiplexing feature. It provide bunch of model updates by one 'wes4store'.
+
+Implementation of cleanup of event multiplexor:
+https://github.com/suprojs/supro/commit/e288ebeb2678d4554a2ee5c051cfb5b0b2d4f655
+
+Example use:
+https://github.com/suprojs/suprolftpd/commit/31d306aae6991d5b93b4d59560e6e853440d525f
 #### REFERENCES
 http://bannockburn.io/2013/06/realtime-grid-updates-with-extjs-nodejs-and-socket-io/
