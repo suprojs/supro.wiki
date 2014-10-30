@@ -98,3 +98,6 @@ Example use:
 https://github.com/suprojs/suprolftpd/commit/31d306aae6991d5b93b4d59560e6e853440d525f
 #### REFERENCES
 http://bannockburn.io/2013/06/realtime-grid-updates-with-extjs-nodejs-and-socket-io/
+
+#### Forum
+[How do I handle server push within ExtJS 4.2.2](http://www.sencha.com/forum/showthread.php?280767-How-do-I-handle-server-push-within-ExtJS-4.2.2-app&p=1072188&viewfull=1#post1072188)
