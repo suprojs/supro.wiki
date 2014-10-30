@@ -1,4 +1,4 @@
-#### RAD API developing using hot swap / reloading of subapis:
+#### Rapid API Developing using hot swap / reloading of subapis:
 Write some code:
 ![image](https://cloud.githubusercontent.com/assets/243627/4784725/f129c578-5d63-11e4-91b8-7bccecb92327.png)
 Reload, check it in web console, view logs in tty console:
