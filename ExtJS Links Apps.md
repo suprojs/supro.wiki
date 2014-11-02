@@ -41,6 +41,12 @@ Build Amazing Web Applications With PHP, Yii and ExtJS
 
 Built free and powerfull web application with ExtJS and Yii Framework
 
+## RAD web based platforms
+
+http://www.crossui.com/
+
+ExtJS on Delphi (oh, man!): http://www.unigui.com/
+
 ## Умершие ExtJS десктопы и оси
 
 ExtJS (основа -- desktop example) + PHP (у каждого свой велосипед)
