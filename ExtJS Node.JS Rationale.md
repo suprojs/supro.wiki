@@ -39,6 +39,11 @@ https://github.com/storminwalker/node-extjs-express
 
 #### SilkJS extjs4 (V8 but not Node.JS)
 
+https://github.com/mschwartz/SilkJS-extjs4
+
 [ExtJS4 on top of Sync V8 server](http://www.sencha.com/forum/showthread.php?160128-Announcing-SilkJS&p=686620&viewfull=1#post686620). Very cool but RIP. Solving of very hard but very effective async problem by Node.JS is much better and thus is actively supported effort. GNU/Hurd failed on that, Linux won. But now it's time for async!!!
 
-https://github.com/mschwartz/SilkJS-extjs4
+Picture from: [http://www.aosabook.org/en/twisted.html](http://www.aosabook.org/en/twisted.html)
+
+![image](https://cloud.githubusercontent.com/assets/243627/4876100/8155394c-62b5-11e4-9d79-9002d7b6f3d3.png)
+
