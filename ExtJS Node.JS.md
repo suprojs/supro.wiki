@@ -1,3 +1,5 @@
+## Rationale
+
 #### nodejs.extdirect
 
 IMHO it is a bunch of useless (and so-so) code on top of simple stuff just to make possible former `PHP/Java/C# ext-direct` developers to jump into Node.JS train.
