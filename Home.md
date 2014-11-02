@@ -16,6 +16,6 @@
 
 Mostly RIP stuff. But there isn't anything i could took and build on top of.
 
-[[ExtJS Node.JS]]
+[[ExtJS Node.JS Rationale]]
 
-[[ExtJS Links]]
+[[ExtJS Links Apps]]
