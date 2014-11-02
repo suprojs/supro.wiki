@@ -13,11 +13,13 @@ https://github.com/jurisv/nodejs.extdirect
 Very cool. But it is fancy "no-no" stuff and RIP.
 - First, UI is much more complex thing than backend.
 - Second, why make backend as hard as UI and introduce aliasing/collisions of functionality in dev's head?
-- Third, JS is everywhere -- which is OK already! Let you node.js buddy to develop API in very simple as `npm` way. That's because ExtJS has a very high learning curve.
+- Third, JS is everywhere -- which is OK already!
+
+You are smart UI-wizard, cool! But let your `node.js` backend buddy to develop API in a very simple way as in `npm's` **Design Philosophy**: ["No frameworks. Everything is done using small, simple, standalone modules that work with vanilla Node.js http servers."](https://github.com/npm/npm-www/blob/2b73837ff5d0c662b2ebd1b905efdd131cbbc278/README.md#design-philosophy). That's because ExtJS has a very high learning curve.
 
 https://github.com/xenophy/ext-server
 
-#### extjs-node, extnode, nextjs
+#### extjs-node, extnode, nextjs, etc., etc.
 
 Same but even older. Ouh, man!
 
