@@ -17,3 +17,36 @@
 [ExtJS Alex Blog](http://nohuhu.org/)
 
 [bannockburn.io blog](http://bannockburn.io/blog/)
+
+
+### ExtJS + serious Backend
+
+ - [DNET Open source ERP](http://www.dnet-ebusiness-suite.com/)
+
+Это `Java` монстр до того, что `ExtJS` код трудно узнать.
+
+ - [Netzke](http://netzke.org/demo/)
+
+MODULAR GUI DEVELOPMENT FOR WEB. Client-server components with Sencha Ext JS and Ruby on Rails.
+
+JavaScript? Забудьте! Только наш любимый Ruby! Свои UI компоненты? Извините, есть только то, что наrubлено.
+
+R.I.P.: "As of April 2014, no further development is planned"
+
+ - [Ext4Yii Framework](http://www.ext4yii.com/)
+
+Build Amazing Web Applications With PHP, Yii and ExtJS
+
+ - [PHPEXTJS](http://phpextjs.com/)
+
+Built free and powerfull web application with ExtJS and Yii Framework
+
+## Умершие ExtJS десктопы и оси
+
+ExtJS (основа -- desktop example) + PHP (у каждого свой велосипед)
+
+ - [Bleextop](http://www.bleext.com/products/bleextop-a-desktop-for-ext4-and-codeigniter/)
+ 
+ - [ExtDesk](http://extdesk.net/)
+
+ - [Kebab WebOS](http://kebab-project.com/)
