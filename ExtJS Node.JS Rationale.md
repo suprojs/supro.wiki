@@ -41,9 +41,21 @@ https://github.com/storminwalker/node-extjs-express
 
 https://github.com/mschwartz/SilkJS-extjs4
 
-[ExtJS4 on top of Sync V8 server](http://www.sencha.com/forum/showthread.php?160128-Announcing-SilkJS&p=686620&viewfull=1#post686620). Very cool but RIP. Solving of very hard but very effective async problem by Node.JS is much better and thus is actively supported effort. GNU/Hurd failed on that, Linux won. But now it's time for async!!!
+[ExtJS4 on top of Sync V8 server](http://www.sencha.com/forum/showthread.php?160128-Announcing-SilkJS&p=686620&viewfull=1#post686620). Very cool but RIP. Solving of very difficult but very effective async problem by Node.JS is much better and thus is actively supported effort. GNU/Hurd failed on that, Linux won. But now it's time for async!!!
+
+> The most cited drawback of the event-driven model is
+programming difficulty. Threaded programs can be structured
+as a single flow of control, using standard linguistic
+constructs such as loops across blocking calls. Eventdriven
+programs, in contrast, require a series of small callback
+functions, one for each blocking operation. Any stackallocated
+variables disappear across callbacks. Thus, eventdriven
+programs rely heavily on dynamic memory allocation
+and are more prone to memory errors in low-level languages
+such as C and C++.
+
+Cited from: [Event-driven Programming for Robust Software](http://people.csail.mit.edu/nickolai/papers/dabek-event.pdf)
 
 Picture from: [http://www.aosabook.org/en/twisted.html](http://www.aosabook.org/en/twisted.html)
 
 ![image](https://cloud.githubusercontent.com/assets/243627/4876100/8155394c-62b5-11e4-9d79-9002d7b6f3d3.png)
-
