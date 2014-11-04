@@ -10,7 +10,13 @@ project meets our requirements. Download the GPL version:
 ```
 ***
 
-So for now i just share screenshot of my patches against `ext-all-debug.js` which i strip by `https://github.com/suprojs/supro/blob/master/_strip_ExtJS4_nw.sh` and use as `ext-all-nw.js`: 
+## `ext-all-nw.js` main fix to load it in `node-webkit`
+https://gist.github.com/olecom/4ff4614a7f42aeb3de00
+
+----
+So for now i just share screenshot of my patches against `ext-all-debug.js` which i strip by `https://github.com/suprojs/supro/blob/master/_strip_ExtJS4_nw.sh` and use as `ext-all-nw.js`.
+
+ 
 
 ![image](https://cloud.githubusercontent.com/assets/243627/4695921/0b8b48e4-581c-11e4-8969-02e367bdad36.png)
 
