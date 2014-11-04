@@ -1,6 +1,6 @@
 Setup + Install:
 * Google Chrome (Canary only now!): https://support.google.com/chrome_webstore/answer/2664769?p=crx_warning&rd=1
-* и Mozilla Firefox дополнение+установка: https://addons.mozilla.org/ru/firefox/addon/scriptish/
+* Mozilla Firefox plugin: https://addons.mozilla.org/ru/firefox/addon/scriptish/
 
 Script in `app_modules/userman` to authorize `dev/developer.local`:
 
