@@ -96,6 +96,14 @@ https://github.com/suprojs/supro/commit/e288ebeb2678d4554a2ee5c051cfb5b0b2d4f655
 
 Example use:
 https://github.com/suprojs/suprolftpd/commit/31d306aae6991d5b93b4d59560e6e853440d525f
+
+##### Optimized cell/row updates without full re-rendering
+Impementation:
+https://github.com/suprojs/supro/commit/f90c8df8f9ffca07fcbaa5d347b9dbd77ab62337
+
+Example use:
+https://github.com/suprojs/suprolftpd/commit/2932c8e4b58c0db45242dde1eaaffdf63d80454b
+
 #### REFERENCES
 http://bannockburn.io/2013/06/realtime-grid-updates-with-extjs-nodejs-and-socket-io/
 
