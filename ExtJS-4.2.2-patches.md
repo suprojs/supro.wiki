@@ -4,7 +4,8 @@ I was asked to remove fork of the repo with [defacto GPLed ExtJS 4.2.2](http://w
 
 Here is version to be used with SUPRO: **https://github.com/suprojs/extjs-4.2**
 
-If FSF member #6835 -- Sencha -- is going to punish or sue... Will see.
+Hope FSF member #6835 -- Sencha -- is not going to punish or sue...
+
 ***
 #### Working in Open Source?
 ```
