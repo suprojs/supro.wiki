@@ -58,5 +58,6 @@ ExtJS (основа -- desktop example) + PHP (у каждого свой вел
  - [Kebab WebOS](http://kebab-project.com/)
 
 ## Var
+ - [Customize themes](http://certun.com/extjs-4-themer/)
 
  - https://github.com/bitfiction/extjs-mvc-rest-java-hibernate-application-template
