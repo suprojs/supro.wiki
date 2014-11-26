@@ -9,4 +9,4 @@ That is right! I do't want to stand by the fan.
 "This is why frameworks matter. Go pick one.
 (The author is highly biased as the maintainer of one such framework)"
 
-Yes, and i'm talking about СУПРО framework.
+Yes, and i'm talking about SUPRO.
