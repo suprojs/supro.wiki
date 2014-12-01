@@ -16,7 +16,7 @@
 
 #### NIH Homework
 
-Mostly RIP stuff. But there isn't anything i could took and build on top of.
+Mostly RIP stuff. But there isn't anything i could take and build on top of.
 
 [[ExtJS Node.JS Rationale]]
 
