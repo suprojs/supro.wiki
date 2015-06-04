@@ -3,7 +3,8 @@
 I was asked to remove fork of the repo with [defacto GPLed ExtJS 4.2.2](http://web.archive.org/web/20131001121723/http://www.sencha.com/products/extjs/download/):
 
 Here is version to be used with SUPRO: **https://github.com/suprojs/extjs-4.2**
-with:
+
+which has:
 * bug fixes,
 * speed and usability optimizations,
 * some really needed API changes.
